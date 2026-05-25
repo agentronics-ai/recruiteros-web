@@ -1,0 +1,120 @@
+---
+layout: layout.njk
+pageKey: desktop
+permalink: /desktop-app.html
+---
+
+{% set h = site.desktop %}
+<section class="page-hero">
+  <div class="container container-wide">
+    <span class="eyebrow">{{ h.hero.eyebrow }}</span>
+    <h1>{{ h.hero.titleHtml | safe }}</h1>
+    <p>{{ h.hero.body }}</p>
+    <div class="ctas">
+      <a href="#cta" class="btn btn-primary btn-lg">{{ h.hero.ctaPrimary }}</a>
+      <a href="#cta" class="btn btn-ghost btn-lg">{{ h.hero.ctaSecondary }}</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container container-wide">
+    {% for f in h.features %}
+      <div class="feature-row reveal{% if loop.index is even %} reverse{% endif %}">
+        <div>
+          <span class="eyebrow">{{ f.eyebrow }}</span>
+          <h2 style="margin-top:14px;">{{ f.title }}</h2>
+          <p style="margin-top:14px;">{{ f.body }}</p>
+          <ul class="tight-list" style="margin-top:18px;">
+            {% for b in f.bullets %}<li>{{ b }}</li>{% endfor %}
+          </ul>
+        </div>
+        <div class="feature-mock">
+          {% if f.mock == "coverage" %}
+            <div class="record-card-head" style="margin-bottom:14px;">
+              <div>
+                <div class="record-card-name">VP of Engineering · client intake</div>
+                <div class="hero-card-sub">Live call · 00:22:41</div>
+              </div>
+              <span class="hero-card-tag">3 strong · 1 conflict · 1 missing</span>
+            </div>
+            <div class="coverage-grid">
+              <div class="coverage-row ok"><span class="label">Scale experience</span><div class="bar"><span style="--w:100%"></span></div><span class="state">✓</span></div>
+              <div class="coverage-row ok"><span class="label">Comp band</span><div class="bar"><span style="--w:100%"></span></div><span class="state">✓</span></div>
+              <div class="coverage-row ok"><span class="label">Board exposure</span><div class="bar"><span style="--w:100%"></span></div><span class="state">✓</span></div>
+              <div class="coverage-row miss"><span class="label">Must-have: payments</span><div class="bar"><span style="--w:50%"></span></div><span class="state">!</span></div>
+              <div class="coverage-row miss"><span class="label">Reporting line</span><div class="bar"><span style="--w:0%"></span></div><span class="state">?</span></div>
+            </div>
+          {% elif f.mock == "transcript" %}
+            <div class="transcript">
+              <div class="t-row recruiter"><div class="t-who">You</div><div class="t-text">When you picture this VPE in a year, what's the org look like?</div></div>
+              <div class="t-row candidate"><div class="t-who">Client</div><div class="t-text">Probably 50-plus engineers, multi-region. Someone who's scaled a platform org through that before.</div></div>
+              <div class="t-row recruiter"><div class="t-who">You</div><div class="t-text">And on payments background — is that a must-have or nice-to-have?</div></div>
+              <div class="t-row candidate"><div class="t-who">Client</div><div class="t-text">Helpful, definitely. Required, probably yes.</div></div>
+              <div class="t-row prompt">
+                <div class="t-who">Conflict — review needed</div>
+                <div class="t-text">Earlier: "helpful." Now: "required." Recruiter to confirm before this becomes a hard filter.</div>
+              </div>
+            </div>
+          {% else %}
+            <div class="record-card-head" style="margin-bottom:14px;">
+              <div>
+                <div class="record-card-name">Search · VP Engineering · Series-B fintech</div>
+                <div class="hero-card-sub">applied from intake · 00:22:41 · 7 fields approved</div>
+              </div>
+              <span class="hero-card-tag">All fields sourced</span>
+            </div>
+            <div class="record-rows">
+              <div class="record-row"><div class="key">Scale experience</div><div class="val"><code>50+ engineers, multi-region</code> · 00:11:04</div></div>
+              <div class="record-row"><div class="key">Comp band</div><div class="val"><code>$320k–$360k</code> base + equity · 00:14:52</div></div>
+              <div class="record-row"><div class="key">Board exposure</div><div class="val">"quarterly board updates" · 00:19:30</div></div>
+              <div class="record-row"><div class="key">Reporting line</div><div class="val">CEO direct · approved · 00:24:08</div></div>
+              <div class="record-row"><div class="key">Must-have: payments</div><div class="val"><code>required</code> · resolved by recruiter</div></div>
+            </div>
+            <div class="record-card-foot">
+              <span class="ok">Ready for scorecard</span>
+              <span class="mono">srch_VPE_a91…</span>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.trustHead.eyebrow }}</span>
+        <h2>{{ h.trustHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.trustHead.lead }}</p></div>
+    </div>
+    <div class="pillars">
+      {% for t in h.trust %}
+        <div class="pillar reveal">
+          <div class="pillar-icon">{{ t.icon }}</div>
+          <h3>{{ t.title }}</h3>
+          <p>{{ t.body }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="container container-wide">
+    <div class="cta-banner reveal">
+      <div>
+        <h2>{{ h.cta.title }}</h2>
+        <p>{{ h.cta.body }}</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-primary btn-lg">{{ h.cta.primary }}</a>
+        <a href="#" class="btn btn-ghost-light">{{ h.cta.secondary }}</a>
+        <small>{{ h.cta.small }}</small>
+      </div>
+    </div>
+  </div>
+</section>

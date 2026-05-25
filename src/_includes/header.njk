@@ -1,0 +1,26 @@
+<header class="site-header" id="siteHeader">
+  <div class="nav-backdrop" aria-hidden="true"></div>
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">{{ site.common.brand.name }}</span>
+      <span class="brand-pill">{{ site.common.brand.pill }}</span>
+    </a>
+    <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-menu" id="siteMenu">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" class="{% if pageKey == 'home' %}active{% endif %}">{{ site.common.nav.platform }}</a>
+        <a href="/how-it-works.html" class="{% if pageKey == 'hiw' %}active{% endif %}">{{ site.common.nav.howItWorks }}</a>
+        <a href="/desktop-app.html" class="{% if pageKey == 'desktop' %}active{% endif %}">{{ site.common.nav.desktop }}</a>
+        <a href="/case-studies.html" class="{% if pageKey == 'caseStudies' %}active{% endif %}">{{ site.common.nav.caseStudies }}</a>
+        <a href="/pricing.html" class="{% if pageKey == 'pricing' %}active{% endif %}">{{ site.common.nav.pricing }}</a>
+      </nav>
+      <div class="nav-cta-group">
+        <a href="#" class="btn btn-ghost">{{ site.common.nav.signIn }}</a>
+        <a href="/pricing.html#cta" class="btn btn-primary">{{ site.common.nav.cta }}</a>
+      </div>
+    </div>
+  </div>
+</header>

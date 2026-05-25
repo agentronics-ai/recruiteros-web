@@ -1,0 +1,96 @@
+---
+layout: layout.njk
+pageKey: pricing
+permalink: /pricing.html
+---
+{% set h = site.pricing %}
+
+<section class="page-hero">
+  <div class="container container-wide">
+    <span class="eyebrow">{{ h.hero.eyebrow }}</span>
+    <h1>{{ h.hero.titleHtml | safe }}</h1>
+    <p>{{ h.hero.body }}</p>
+    <div class="ctas">
+      <a href="#cta" class="btn btn-primary btn-lg">{{ h.hero.ctaPrimary }}</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.tiersHead.eyebrow }}</span>
+        <h2>{{ h.tiersHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.tiersHead.lead }}</p></div>
+    </div>
+
+    <div class="tiers">
+      {% for t in h.tiers %}
+        <div class="tier reveal{% if t.featured %} featured{% endif %}">
+          {% if t.badge %}<span class="tier-badge">{{ t.badge }}</span>{% endif %}
+          <h3>{{ t.name }}</h3>
+          <div class="tier-price">{{ t.price }}</div>
+          <p class="tier-desc">{{ t.desc }}</p>
+          <a href="#cta" class="btn {% if t.featured %}btn-primary{% else %}btn-ghost{% endif %}">{{ t.cta }}</a>
+          <div class="tier-rule"></div>
+          <ul class="feat-list">
+            {% for f in t.feats %}
+              <li class="{% if f.inherit %}inherit{% endif %}">{{ f.html | safe }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft tight">
+  <div class="container container-wide">
+    <div class="note-rows">
+      {% for n in h.notes %}
+        <div class="note-row reveal">
+          <div class="ico">✓</div>
+          <p>{{ n }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.faqHead.eyebrow }}</span>
+        <h2>{{ h.faqHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.faqHead.lead }}</p></div>
+    </div>
+
+    <div class="faq">
+      {% for f in h.faq %}
+        <details class="faq-item"{% if f.open %} open{% endif %}>
+          <summary>{{ f.q }}</summary>
+          <div class="answer">{{ f.a | safe }}</div>
+        </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="container container-wide">
+    <div class="cta-banner reveal">
+      <div>
+        <h2>{{ h.cta.title }}</h2>
+        <p>{{ h.cta.body }}</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-primary btn-lg">{{ h.cta.primary }}</a>
+        <small>{{ h.cta.small }}</small>
+      </div>
+    </div>
+  </div>
+</section>

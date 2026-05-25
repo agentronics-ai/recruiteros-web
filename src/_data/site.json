@@ -1,0 +1,566 @@
+{
+  "title": {
+    "home": "RecruiterOS — Defensible AI for executive & specialist search",
+    "hiw": "How it works — RecruiterOS",
+    "desktop": "Desktop app — RecruiterOS",
+    "caseStudies": "Case studies — RecruiterOS",
+    "pricing": "Pricing — RecruiterOS"
+  },
+  "meta": {
+    "home": {
+      "description": "RecruiterOS is the AI-assisted operating system for high-touch search — executive, retained, and specialist mandates. Document-grounded extraction, confidence-labeled fields, evidence-backed scorecards, recruiter-approved outputs, and a full audit trail. The desktop app captures live intake and qualification calls.",
+      "ogTitle": "RecruiterOS — Defensible AI for executive & specialist search",
+      "ogDescription": "Governed automation for complex searches. AI extracts, the recruiter approves, every field is sourced and audited. The desktop app captures live intake and candidate calls.",
+      "twTitle": "RecruiterOS — Defensible AI for executive search",
+      "twDescription": "Governed automation for high-stakes search. AI extracts, the recruiter decides, the system audits. Desktop app captures the call."
+    },
+    "hiw": {
+      "description": "How RecruiterOS works: structured intake, document-grounded extraction with confidence labels, schema validation, recruiter-approved requirements and evidence-backed scorecards, and a full audit trail of what changed and why. The web app is the system of record; the desktop app is the live conversation surface.",
+      "ogTitle": "How it works — RecruiterOS",
+      "ogDescription": "The governed pipeline behind a recruiter-controlled OS: extract, validate, approve, score, defend — with sourced evidence on every field."
+    },
+    "desktop": {
+      "description": "The RecruiterOS desktop app sits beside your client intake and candidate qualification calls. It transcribes, extracts requirements and evidence into the canonical schema, labels each field with confidence and support, and routes anything weak or conflicting to recruiter review before it touches the record.",
+      "ogTitle": "Desktop app — RecruiterOS",
+      "ogDescription": "The conversation surface for high-stakes search. Live extraction with confidence labels, approval gates, and a sourced audit trail on every applied field."
+    },
+    "caseStudies": {
+      "description": "How executive search firms, retained boutiques, and specialist recruiting teams use RecruiterOS to run defensible searches — with sourced evidence on every requirement, scorecard, and client deliverable.",
+      "ogTitle": "Case studies — RecruiterOS",
+      "ogDescription": "Governed automation in production. Faster intake-to-scorecard, sourced rationale on every shortlist, audit trail every client can read."
+    },
+    "pricing": {
+      "description": "RecruiterOS pricing — start free for solo recruiters, scale by seat. Web system of record, canonical schema, and audit trail on every plan. Desktop conversation surface unlocks at Studio.",
+      "ogTitle": "Pricing — RecruiterOS",
+      "ogDescription": "Per-seat pricing for governed recruiting. Free for solo recruiters; Studio adds the desktop conversation surface; Team for agencies, retained boutiques, and in-house exec teams."
+    }
+  },
+  "common": {
+    "brand": { "name": "RecruiterOS", "pill": "Beta" },
+    "nav": {
+      "platform": "Platform",
+      "howItWorks": "How it works",
+      "desktop": "Desktop app",
+      "caseStudies": "Case studies",
+      "pricing": "Pricing",
+      "signIn": "Sign in",
+      "cta": "Start for free →"
+    },
+    "footer": {
+      "tagline": "The AI-assisted operating system for structured, defensible recruiting. Built for executive search, retained mandates, and specialist hiring teams who need every requirement, score, and recommendation to hold up in front of a client.",
+      "platformHead": "Platform",
+      "platformLinks": [
+        { "label": "How it works", "href": "/how-it-works.html" },
+        { "label": "Desktop app", "href": "/desktop-app.html" },
+        { "label": "Case studies", "href": "/case-studies.html" },
+        { "label": "Pricing", "href": "/pricing.html" }
+      ],
+      "companyHead": "Company",
+      "companyLinks": [
+        { "label": "About", "href": "#" },
+        { "label": "Careers", "href": "#" },
+        { "label": "Contact", "href": "#" },
+        { "label": "Changelog", "href": "#" }
+      ],
+      "trustHead": "Trust",
+      "trustLinks": [
+        { "label": "Security", "href": "#" },
+        { "label": "Privacy", "href": "#" },
+        { "label": "Data processing", "href": "#" },
+        { "label": "Terms", "href": "#" }
+      ],
+      "copyright": "© 2026 RecruiterOS. All rights reserved."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "AI-assisted recruiting OS",
+      "titleHtml": "The <em>defensible</em> AI operating system for high-stakes search.",
+      "subHtml": "For executive search, retained boutiques, and specialist recruiting teams. RecruiterOS extracts signal from messy intake calls, briefs, and candidate documents — then puts the recruiter in control of every requirement, score, and client-ready output.",
+      "ctaPrimary": "Start for free →",
+      "ctaSecondary": "See how it works",
+      "meta": [
+        "Document-grounded extraction",
+        "Confidence-labeled fields",
+        "Recruiter-approved outputs",
+        "Full audit trail"
+      ]
+    },
+    "evidence": {
+      "title": "VP of Engineering · Series-B fintech",
+      "context": "Retained search · 7 candidates scored against 12 requirements",
+      "tag": "Recruiter-approved",
+      "bars": [
+        { "label": "Mandate coverage", "w": 94, "val": "94%" },
+        { "label": "Evidence-cited fields", "w": 88, "val": "88%" },
+        { "label": "Conflict-free reqs", "w": 100, "val": "12/12" }
+      ],
+      "rows": [
+        { "label": "Top match score", "baseline": "—", "skill": "87 / 100" },
+        { "label": "Fields auto-applied", "baseline": "—", "skill": "31 / 47" },
+        { "label": "Fields sent to review", "baseline": "—", "skill": "16 / 47" },
+        { "label": "Audit entries", "baseline": "—", "skill": "63 logged" }
+      ],
+      "foot": "intake · brief · resumes · interviews ✓",
+      "hash": "srch_VPE_a91…"
+    },
+    "logoStrip": {
+      "label": "Built for high-touch recruiting",
+      "marks": [
+        { "logo": "Ex", "label": "Executive search" },
+        { "logo": "Re", "label": "Retained" },
+        { "logo": "Bo", "label": "Boutique" },
+        { "logo": "Sp", "label": "Specialist" },
+        { "logo": "In", "label": "In-house exec" },
+        { "logo": "Pe", "label": "PE / VC talent" }
+      ]
+    },
+    "stats": [
+      { "num": "100", "unit": "%", "label": "of applied fields carry a cited source and confidence label" },
+      { "num": "0", "unit": ".", "label": "silent edits — every applied change is logged with what, where from, and why" },
+      { "num": "3", "unit": "×", "label": "faster from intake call to recruiter-approved scorecard" },
+      { "num": "1", "unit": "↻", "label": "system of record across web, desktop, and client-ready outputs" }
+    ],
+    "pillarsHead": {
+      "eyebrow": "Governed automation",
+      "title": "AI extracts. The recruiter decides. Everything is sourced.",
+      "lead": "RecruiterOS is built for searches where quality, evidence, and client communication matter. AI does the clerical work — parsing transcripts, briefs, resumes, and interview notes into structured signal — but no field, requirement, or score becomes official until the recruiter approves it."
+    },
+    "pillars": [
+      {
+        "icon": "01",
+        "title": "Capture & extract",
+        "body": "Client intake transcripts, job briefs, candidate resumes, and interview notes flow into a single canonical schema. The desktop app captures live calls; the web app handles documents and async review.",
+        "bullets": [
+          "Client intake & candidate call capture",
+          "Resume, brief, and document parsing",
+          "Every extracted field linked to its source"
+        ]
+      },
+      {
+        "icon": "02",
+        "title": "Validate & govern",
+        "body": "Each extracted field is validated against schema and labeled with a confidence and support level. Strongly grounded fields can be preselected. Weak, missing, or conflicting fields are routed to recruiter review before anything is applied.",
+        "bullets": [
+          "Schema validation on every field",
+          "Confidence + support labels per field",
+          "Approval gates before fields go live"
+        ]
+      },
+      {
+        "icon": "03",
+        "title": "Score & defend",
+        "body": "Requirements, weights, and scorecards are recruiter-approved. Scoring is deterministic and explainable. Outputs — shortlists, candidate writeups, client updates — ship with sourced evidence and a full audit trail.",
+        "bullets": [
+          "Deterministic, weighted scoring",
+          "Evidence-backed scorecard comparison",
+          "Audit trail on every applied change"
+        ]
+      }
+    ],
+    "skillSection": {
+      "eyebrow": "The desktop app",
+      "titleHtml": "The <em>conversation surface</em> for the recruiter-controlled OS.",
+      "body1": "Intake calls, candidate qualifications, and reference checks are where the real signal lives — and where most of it gets lost in notes. The RecruiterOS desktop app sits beside your call, transcribes it, and extracts requirements, evidence, and red flags directly into the canonical schema.",
+      "body2": "Nothing is silently applied. Every extracted field carries a confidence label and a source pointer back to the moment in the call. Strong fields are preselected for one-click approval; weak or conflicting fields wait for recruiter judgment.",
+      "bullets": [
+        "<strong>Live extraction during the call</strong> — requirements, evidence, comp, motivations",
+        "<strong>Confidence + support labels</strong> — see why each field was extracted",
+        "<strong>Approval gates</strong> — strong fields preselected, weak fields routed to review",
+        "<strong>Source-anchored evidence</strong> — every value cites a call timestamp",
+        "<strong>Conflict surfacing</strong> — when extraction disagrees with prior intake, both sides are shown",
+        "<strong>Privacy-first</strong> — opt-in per call, on-device transcription where possible"
+      ]
+    },
+    "skillCard": {
+      "name": "Live extraction — VP Engineering intake",
+      "version": "live · 00:22:41",
+      "rows": [
+        { "key": "Scale experience", "valHtml": "<code>50+ engineers, multi-region</code> — <strong>strong</strong> · 00:11:04" },
+        { "key": "Comp band", "valHtml": "<code>$320k–$360k base + equity</code> — <strong>strong</strong> · 00:14:52" },
+        { "key": "Must-have: payments", "valHtml": "<strong>conflict</strong> — client said \"helpful\" then \"required\" · review needed" },
+        { "key": "Reporting line", "valHtml": "<strong>missing</strong> — prompt suggested" },
+        { "key": "Board exposure", "valHtml": "covered — \"quarterly board updates\" · 00:19:30" }
+      ],
+      "footStatus": "3 strong · 1 conflict · 1 missing",
+      "footMeta": "live · auto-write off until approved"
+    },
+    "flow": {
+      "eyebrow": "From mandate to recommendation",
+      "title": "Intake → extract → validate → approve → defend.",
+      "lead": "Every search runs through the same governed pipeline. The recruiter spends time on judgment — interpreting the mandate and comparing candidates. RecruiterOS does the clerical work in between, with an audit trail on everything it touches.",
+      "steps": [
+        { "num": "STEP 01", "title": "Intake", "body": "Client kickoffs, briefs, and candidate calls captured by the desktop app or uploaded to the web app." },
+        { "num": "STEP 02", "title": "Extract", "body": "Documents and transcripts parsed into the canonical schema, with a source pointer on every field." },
+        { "num": "STEP 03", "title": "Validate", "body": "Schema checks plus confidence and support labels. Strong fields preselected; weak fields routed to review." },
+        { "num": "STEP 04", "title": "Approve", "body": "Recruiter approves requirements, weights, and scorecards. Nothing becomes official until they sign off." },
+        { "num": "STEP 05", "title": "Defend", "body": "Client-ready scorecards, candidate writeups, and updates ship with sourced evidence and a full audit trail." }
+      ]
+    },
+    "industriesHead": {
+      "eyebrow": "Where RecruiterOS fits",
+      "title": "Built for searches where the recommendation has to hold up.",
+      "lead": "If you place senior leaders, technical specialists, or confidential mandates — and your client expects a defensible recommendation, not a list of resumes — RecruiterOS is built for the way you already work."
+    },
+    "industries": [
+      { "tag": "Executive search", "title": "C-suite & senior leadership", "body": "Capture nuanced mandate detail — leadership style, board exposure, deal terms — with confidence labels on every field and an audit trail your client can read.", "examples": ["CFO, CRO, CPO mandates", "Confidential mode", "Long-form motivation tracking"] },
+      { "tag": "Retained search", "title": "Retained boutiques", "body": "Run a defensible process: structured intake, evidence-cited shortlists, and client updates that ship with sourced rationale — not recruiter prose.", "examples": ["Per-mandate scorecards", "Sourced shortlist exports", "Client-ready writeups"] },
+      { "tag": "Specialist", "title": "Technical & specialist hiring", "body": "Heads of Product, Engineering, Data, Security — searches where requirements are detailed, evidence matters, and a generic resume parser misses the point.", "examples": ["Skill matrix matching", "Domain-specific schemas", "Evidence-cited rationale"] },
+      { "tag": "PE / VC talent", "title": "Portfolio & operator searches", "body": "Stand up a search across a portfolio with consistent intake, scorecards, and audit trails — every search defensible to the deal team.", "examples": ["Portfolio-wide schemas", "Operator scorecards", "Cross-search analytics"] },
+      { "tag": "In-house exec", "title": "Internal executive recruiting", "body": "Bring the same governance to internal exec hires: documented mandate, evidence-backed scorecard, audit trail for the board and the comp committee.", "examples": ["Mandate intake from CEO/Board", "Internal vs external comparison", "Comp committee export"] },
+      { "tag": "Confidential", "title": "Off-market & sensitive searches", "body": "Tight access controls, configurable retention, and on-device transcription for mandates that cannot leave the room.", "examples": ["Workspace-scoped audit log", "On-device transcription", "Per-search access control"] }
+    ],
+    "cfoHead": {
+      "eyebrow": "The defensibility checklist",
+      "title": "Six questions a defensible search has to answer.",
+      "lead": "Every requirement, score, and recommendation in RecruiterOS is sourced and recruiter-approved. By the time you ship a shortlist, all six of these are already in the record."
+    },
+    "cfoQs": [
+      { "num": "Q · 01", "title": "What did the client actually ask for?", "body": "Mandate parsed from intake transcripts and the brief into a structured requirement set, recruiter-approved before it becomes the baseline." },
+      { "num": "Q · 02", "title": "Which requirements are hard, and which are weighted?", "body": "Recruiter sets hard filters and explicit weights per search. Defaults are visible; nothing is buried inside a model." },
+      { "num": "Q · 03", "title": "What evidence supports each candidate?", "body": "Every score links back to its source — a resume line, a call timestamp, a recruiter note. No silent inferences." },
+      { "num": "Q · 04", "title": "Where is the extraction weak or in conflict?", "body": "Confidence and support labels surface weak or conflicting fields for recruiter review before anything is applied." },
+      { "num": "Q · 05", "title": "Why is candidate A above candidate B?", "body": "Deterministic scoring with an evidence-backed scorecard. The comparison is explainable on a single page." },
+      { "num": "Q · 06", "title": "What changed, when, and why?", "body": "Every applied change is in the audit trail — what was extracted, where from, who approved it, and what override reason was given." }
+    ],
+    "quote": {
+      "text": "What we needed wasn't an AI that fills forms. We needed AI that extracts what we say into a record we can defend. RecruiterOS is the first tool that treats the recruiter as the authority and shows its work.",
+      "name": "Partner, retained executive search firm",
+      "context": "Pilot, North America"
+    },
+    "resourcesHead": {
+      "eyebrow": "Insights",
+      "title": "How high-touch recruiters think about AI, evidence, and audit.",
+      "lead": "Short reads on governed automation in recruiting — why extraction needs confidence labels, why scoring should be deterministic, and why an ATS is not a system of record for high-stakes search."
+    },
+    "resources": [
+      { "thumb": "Governed > generative.", "tag": "Briefing · 6 min", "title": "Why governed automation beats AI form-filling for executive search.", "body": "How confidence labels, schema validation, and recruiter approval gates change what AI can safely do in a high-touch search.", "cta": "Read briefing →" },
+      { "thumb": "Evidence or it didn't happen.", "tag": "Architecture · 8 min", "title": "Anatomy of an evidence-backed scorecard.", "body": "What it takes — schema, source pointers, deterministic scoring, audit trail — to ship a scorecard a client will actually trust.", "cta": "Read architecture →" },
+      { "thumb": "Sample export.", "tag": "Sample · PDF", "title": "What a defensible client-ready shortlist looks like.", "body": "Hard filters, weighted preferences, sourced evidence, override reasons, and the audit trail behind every applied change.", "cta": "View sample →" }
+    ],
+    "cta": {
+      "title": "Run your next mandate on RecruiterOS.",
+      "body": "Set up a search, capture your next intake call on the desktop app, and see the structured record, the confidence-labeled fields, and the evidence-backed scorecard before your first candidate call.",
+      "primary": "Start for free →",
+      "secondary": "Talk to founder",
+      "small": "Free for solo recruiters · No credit card · Cancel anytime"
+    }
+  },
+  "hiw": {
+    "hero": {
+      "eyebrow": "Architecture",
+      "titleHtml": "How <em>messy inputs</em> become a defensible search record.",
+      "body": "RecruiterOS has two surfaces: a web app where the system of record lives, and a desktop app that captures intake calls and candidate qualifications. The governed pipeline below runs the same way regardless of where data enters.",
+      "ctaPrimary": "Start for free →"
+    },
+    "pipelineHead": {
+      "eyebrow": "The governed pipeline",
+      "title": "Five stages. Each one is sourced, validated, and recruiter-approved.",
+      "lead": "Nothing is silently applied. Every value carries a confidence label and a source pointer, and any field that becomes part of the record was either preselected because it was strong, or routed to the recruiter for review."
+    },
+    "pipeline": [
+      { "num": "STEP 01", "title": "Ingest", "body": "Inputs flow in from three streams — recruiter calls (desktop), uploaded resumes, briefs, and interview notes (web), and client intake transcripts." },
+      { "num": "STEP 02", "title": "Extract & structure", "body": "Each input is parsed into the canonical schema: search requirements on one side, candidate evidence on the other. Source pointer preserved on every field." },
+      { "num": "STEP 03", "title": "Validate", "body": "Schema validation plus confidence and support labels per field. Strong fields preselected for approval; weak, missing, or conflicting fields surface for recruiter review." },
+      { "num": "STEP 04", "title": "Approve & score", "body": "Recruiter approves requirements, weights, and candidate evidence. Deterministic scoring produces an evidence-backed scorecard the recruiter can override with a written reason." },
+      { "num": "STEP 05", "title": "Ship & audit", "body": "Client-ready scorecards, writeups, and updates export with sourced evidence. Every applied change is logged in an immutable audit trail." }
+    ],
+    "rolesHead": {
+      "eyebrow": "AI vs. recruiter authority",
+      "title": "The model extracts. The recruiter decides. The system audits.",
+      "lead": "We use language models for what they're genuinely good at — turning messy human input into structured candidate data. We do not use them to silently rank candidates or invent evidence. Every score is rule-based and every applied field is recruiter-approved."
+    },
+    "rolesCan": {
+      "role": "The model can",
+      "title": "Turn unstructured input into validated, source-linked fields",
+      "body": "Transcribe intake calls, parse briefs and resumes, extract requirements and evidence into the canonical schema, label each field with confidence and support, and draft candidate rationales the recruiter can edit.",
+      "bullets": [
+        "Operates only on the input it was given",
+        "Outputs validated against the canonical schema",
+        "Every extracted field cites its source and carries a confidence label"
+      ]
+    },
+    "rolesCannot": {
+      "role": "The model cannot",
+      "title": "Silently apply, score, or ship",
+      "body": "It cannot apply weak or conflicting fields without recruiter approval, invent evidence a candidate didn't provide, change ranking weights, or send a client deliverable without a human in the loop.",
+      "bullets": [
+        "Weak or conflicting fields require recruiter review",
+        "Scoring is deterministic, not model-based",
+        "Every export requires recruiter approval and is audited"
+      ]
+    },
+    "gatesHead": {
+      "eyebrow": "Approval gates",
+      "title": "Six gates between extraction and the client deliverable.",
+      "lead": "These are the checks the platform runs on your behalf. A failing gate doesn't stop you — it surfaces what's weak so the recruiter sees it before the client does."
+    },
+    "gates": [
+      { "num": "01", "title": "Mandate parsed", "body": "Client intake and brief parsed into the canonical schema. Recruiter approves the requirement set as the baseline before scoring begins." },
+      { "num": "02", "title": "Hard filters & weights set", "body": "Hard filters and weighted preferences are explicit. Defaults are visible; the recruiter chooses whether to keep them." },
+      { "num": "03", "title": "Confidence thresholds applied", "body": "Strong fields can be preselected. Anything below the workspace threshold is routed to recruiter review." },
+      { "num": "04", "title": "Evidence linked", "body": "Every candidate field cites a source — resume line, call timestamp, or recruiter note. Unsourced fields are flagged." },
+      { "num": "05", "title": "Conflicts resolved", "body": "When extractions disagree across calls, briefs, or resumes, both sides are shown until the recruiter resolves the conflict." },
+      { "num": "06", "title": "Override log", "body": "Any rule the recruiter overrides is logged with a written reason, visible on the scorecard and shortlist export." }
+    ],
+    "gatesNote": "If a gate fails, the deliverable can still ship — but the failure is reported in the audit trail and the export. Hiding a gap from the client is not a feature we build.",
+    "lifecycleHead": {
+      "eyebrow": "Search lifecycle",
+      "title": "From mandate kickoff to placement, on one auditable record.",
+      "lead": "The same record that started as a 30-minute kickoff call ends up as the placement audit trail. No re-keying between systems, and every change carries its provenance."
+    },
+    "lifecycle": [
+      { "icon": "01", "title": "Kickoff", "body": "Intake call with the client. Desktop app captures the mandate live; recruiter approves the requirement set." },
+      { "icon": "02", "title": "Sourcing", "body": "Candidates added from inbound, outbound, ATS sync, and resume uploads — all parsed into the same schema." },
+      { "icon": "03", "title": "Qualification", "body": "Recruiter calls qualified candidates. Desktop app extracts evidence; recruiter approves what becomes part of the record." },
+      { "icon": "04", "title": "Scorecard", "body": "Deterministic scoring against approved weights. Recruiter reviews, overrides with reason, and produces a client-ready scorecard." },
+      { "icon": "05", "title": "Placement & audit", "body": "Hire decision, feedback, and the full audit trail logged against the same record for downstream calibration." }
+    ],
+    "cta": {
+      "title": "See the governed pipeline run on your own intake.",
+      "body": "Start a search, install the desktop app, and capture your next mandate kickoff. We'll show you the structured record, the confidence-labeled fields, and the evidence-backed scorecard live.",
+      "primary": "Start for free →",
+      "small": "Free tier · No credit card"
+    }
+  },
+  "desktop": {
+    "hero": {
+      "eyebrow": "Desktop app",
+      "titleHtml": "The <em>conversation surface</em> for high-stakes search.",
+      "body": "The RecruiterOS desktop app sits beside your client intake and candidate qualification calls. It transcribes, extracts requirements and evidence into the canonical schema, and routes anything weak or conflicting to recruiter review before it touches the record.",
+      "ctaPrimary": "Download for macOS",
+      "ctaSecondary": "Download for Windows"
+    },
+    "features": [
+      {
+        "eyebrow": "Live extraction",
+        "title": "See requirements and evidence land in the schema as you talk.",
+        "body": "Every search has a live extraction panel. As the conversation unfolds, the desktop app fills fields it hears, labels each with a confidence and support score, and highlights what's still missing or in conflict.",
+        "bullets": [
+          "Per-field source linked to call timestamp",
+          "Confidence and support labels on every value",
+          "Visible without alt-tabbing — sits in a side panel"
+        ],
+        "mock": "coverage"
+      },
+      {
+        "eyebrow": "Approval gates",
+        "title": "Strong fields preselected. Weak fields wait for you.",
+        "body": "Nothing is silently applied. Strongly grounded fields can be preselected for one-click approval. Weak, missing, or conflicting fields are routed to recruiter review with the source and the reason for the routing.",
+        "bullets": [
+          "Workspace-configurable confidence thresholds",
+          "Conflict view when extractions disagree",
+          "Bulk approve or per-field review"
+        ],
+        "mock": "transcript"
+      },
+      {
+        "eyebrow": "Sourced auto-write",
+        "title": "Approved fields land in the record with provenance.",
+        "body": "When you approve a field, it's written to the candidate or search record with its source pointer, confidence label, and an audit entry. Every value is reviewable and editable later.",
+        "bullets": [
+          "Candidate fields and search fields both covered",
+          "Original transcript preserved as source of truth",
+          "Every applied change is in the audit trail"
+        ],
+        "mock": "record"
+      }
+    ],
+    "trustHead": {
+      "eyebrow": "Privacy & control",
+      "title": "Listening, but only when you say so. Logging, always.",
+      "lead": "The desktop app is opt-in per call. Audio is processed for transcription and extraction, then handled per your workspace's retention policy. Every captured field, override, and export is in the audit log — for you and your client."
+    },
+    "trust": [
+      { "icon": "01", "title": "Per-call opt-in", "body": "Nothing is captured unless you start a session. One click to start, one click to stop. No background listening." },
+      { "icon": "02", "title": "Configurable retention", "body": "Choose how long transcripts and audio are stored — from \"discard after extraction\" to your full retention window." },
+      { "icon": "03", "title": "On-device where possible", "body": "Local transcription on Apple Silicon for sensitive mandates. Cloud only when needed for higher-quality models, with explicit consent." },
+      { "icon": "04", "title": "Immutable audit log", "body": "Every captured field, every approval, every override, every export — written to an immutable audit log scoped to your workspace." }
+    ],
+    "cta": {
+      "title": "Install the desktop app and capture your next intake on it.",
+      "body": "It takes two minutes to install and connects to your existing RecruiterOS workspace. Run it on a single mandate kickoff and see the difference between a recording and a structured, defensible record.",
+      "primary": "Download for macOS",
+      "secondary": "Download for Windows",
+      "small": "Included with every RecruiterOS plan from Studio up · macOS 13+ · Windows 11"
+    }
+  },
+  "caseStudies": {
+    "hero": {
+      "eyebrow": "Case studies",
+      "titleHtml": "Real mandates, real <em>scorecards</em>, defensible to the client.",
+      "body": "Walkthroughs of how executive search firms, retained boutiques, and specialist recruiting teams use RecruiterOS to run governed, evidence-backed searches — without trading speed for defensibility.",
+      "ctaPrimary": "Start for free →"
+    },
+    "items": [
+      {
+        "slug": "retained-executive-boutique",
+        "eyebrow": "Retained executive boutique",
+        "title": "From intake call to recruiter-approved scorecard in 48 hours",
+        "summary": "An 8-partner retained boutique replaced post-call note-writing and ad-hoc scorecards with RecruiterOS — and rebuilt their client deliverable around the audit trail.",
+        "dek": "The team ran client intake calls on the desktop app, let governed extraction populate the schema, and shipped scorecards with sourced evidence and a full audit trail on every applied field.",
+        "meta": [
+          "8 partners, 12 associates",
+          "C-suite and VP mandates",
+          "Retained-only",
+          "Pilot: 10 weeks",
+          "EMEA + North America"
+        ],
+        "metrics": [
+          { "value": "5d → 48h", "label": "median intake-to-approved-scorecard time" },
+          { "value": "100%", "label": "of applied fields sourced and confidence-labeled" },
+          { "value": "−71%", "label": "post-call note-writing time per consultant" },
+          { "value": "0", "label": "scorecards shipped without sourced rationale" }
+        ],
+        "sections": [
+          {
+            "title": "Context",
+            "paragraphs": [
+              "The firm had built a strong reputation on the quality of their client deliverables — but every consultant spent 60–90 minutes after each call writing notes, building scorecards in slides, and reconciling versions across the partner group.",
+              "Half the supporting evidence lived in private notes, not in any system. Onboarding a new associate took months because the process was tribal."
+            ]
+          },
+          {
+            "title": "Rollout",
+            "paragraphs": [
+              "We onboarded the firm in two weeks. Each consultant installed the desktop app and ran their next client intake on it. Per-mandate schemas and weight templates were built with the partner group.",
+              "After three weeks, post-call note-writing was retired. Scorecards were assembled directly from the audit trail, with sourced evidence on every requirement."
+            ]
+          },
+          {
+            "title": "Result",
+            "paragraphs": [
+              "Median intake-to-approved-scorecard time dropped from 5 days to 48 hours. Every shipped scorecard now carries sourced evidence and an audit trail clients can read.",
+              "Partner review time on associate-led searches dropped sharply because the evidence was already in the record — not in someone's notebook."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "specialist-tech-search",
+        "eyebrow": "Specialist technical search",
+        "title": "Defensible CTO and Head of Engineering searches across a PE portfolio",
+        "summary": "A specialist technical search firm used RecruiterOS to standardize how every consultant ran intake, extraction, and scorecard work across multi-portfolio mandates.",
+        "dek": "RecruiterOS gave the firm a single canonical schema, deterministic scoring per mandate, and an audit trail the deal team could read alongside the shortlist.",
+        "meta": [
+          "PE-backed search practice",
+          "9 active mandates",
+          "CTO, Head of Eng, VP Data",
+          "5 consultants",
+          "North America"
+        ],
+        "metrics": [
+          { "value": "100%", "label": "of mandates running on the same schema" },
+          { "value": "−54%", "label": "rework on shortlists rejected for unclear rationale" },
+          { "value": "2.1×", "label": "more candidates qualified per consultant per week" },
+          { "value": "0", "label": "shortlists rejected for missing evidence" }
+        ],
+        "sections": [
+          {
+            "title": "Context",
+            "paragraphs": [
+              "Each consultant had their own way of running intake, building scorecards, and presenting evidence. Deal teams across portfolio companies received deliverables that looked different mandate to mandate, and rationale was inconsistent.",
+              "Shortlists were getting kicked back not because candidates were weak, but because evidence and reasoning weren't legible to the deal team."
+            ]
+          },
+          {
+            "title": "Rollout",
+            "paragraphs": [
+              "The firm built a canonical schema in RecruiterOS for technical leadership mandates. Every kickoff call ran on the desktop app against that schema, regardless of consultant or portfolio company.",
+              "Weights were defined per role family, then tuned per mandate. Candidate rationale became sourced evidence rather than consultant prose."
+            ]
+          },
+          {
+            "title": "Result",
+            "paragraphs": [
+              "Shortlist rejections for unclear rationale dropped to zero. Consultants qualified 2.1× more candidates per week because intake and post-call work both shrank.",
+              "The deal teams now read the audit trail before the consultant's prose summary — a cultural shift the firm hadn't expected, but considers a permanent improvement."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "hero": {
+      "eyebrow": "Pricing",
+      "titleHtml": "Per-seat pricing for <em>governed</em> recruiting.",
+      "body": "Start with a free seat for solo recruiters. Add the desktop conversation surface on Studio. Scale to teams, agencies, and retained practices on Team and Enterprise.",
+      "ctaPrimary": "Start for free →"
+    },
+    "tiersHead": {
+      "eyebrow": "Plans",
+      "title": "Pick the plan that matches how you run a search.",
+      "lead": "Every plan includes the web system of record, the canonical schema, and the audit trail. The desktop conversation surface unlocks at Studio."
+    },
+    "tiers": [
+      {
+        "name": "Solo",
+        "price": "Free",
+        "desc": "For individual recruiters running a few active mandates. Web app and audit trail included.",
+        "cta": "Start for free →",
+        "feats": [
+          { "html": "Web system of record" },
+          { "html": "Up to <strong>2 active mandates</strong>" },
+          { "html": "Document-grounded extraction (briefs, resumes, notes)" },
+          { "html": "Confidence-labeled fields & approval gates" },
+          { "html": "Deterministic scoring & evidence-backed scorecard" },
+          { "html": "Full audit trail" }
+        ]
+      },
+      {
+        "name": "Studio",
+        "price": "$149 / seat / mo",
+        "desc": "For working recruiters running live intake and qualification calls. Adds the desktop conversation surface.",
+        "cta": "Start Studio trial →",
+        "badge": "Most popular",
+        "featured": true,
+        "feats": [
+          { "html": "<strong>Everything in Solo</strong>", "inherit": true },
+          { "html": "<strong>Desktop app</strong> — live extraction & approval gates on calls" },
+          { "html": "Unlimited active mandates" },
+          { "html": "Per-mandate schemas, weights, and approval thresholds" },
+          { "html": "ATS sync (Greenhouse, Lever, Ashby)" },
+          { "html": "Client-ready exports (PDF / shareable link)" }
+        ]
+      },
+      {
+        "name": "Team",
+        "price": "$249 / seat / mo",
+        "desc": "For agencies, retained boutiques, and in-house exec teams. Shared records, role-based access, and partner-grade governance.",
+        "cta": "Talk to sales →",
+        "feats": [
+          { "html": "<strong>Everything in Studio</strong>", "inherit": true },
+          { "html": "Shared workspaces & role-based access" },
+          { "html": "Per-client / per-portfolio schemas" },
+          { "html": "Team coverage, quality, and audit dashboards" },
+          { "html": "SSO (Google, Okta) & SCIM" },
+          { "html": "Priority support & onboarding" }
+        ]
+      }
+    ],
+    "notes": [
+      "All plans include the immutable audit trail and SOC 2-aligned controls; SOC 2 Type I in progress.",
+      "The desktop app runs on macOS 13+ and Windows 11. On-device transcription on Apple Silicon for confidential mandates.",
+      "Annual billing saves 20%. Non-profit and education discounts available."
+    ],
+    "faqHead": {
+      "eyebrow": "FAQ",
+      "title": "Common questions, briefly answered.",
+      "lead": "If yours isn't here, the founder reads the contact form personally."
+    },
+    "faq": [
+      { "q": "Does the AI silently apply fields to my record?", "a": "<p>No. Every field carries a confidence and support label. Strong fields can be preselected for one-click approval; weak, missing, or conflicting fields are routed to recruiter review. Nothing becomes part of the record without your sign-off, and every applied change is in the audit trail.</p>", "open": true },
+      { "q": "How does scoring actually work?", "a": "<p>Scoring is deterministic. Each mandate has hard filters (must match) and weighted preferences (scored). Hard filters are enforced strictly; weighted preferences produce a transparent score the recruiter can tune and override with a written reason. The math is visible per candidate.</p>" },
+      { "q": "Do you record calls without consent?", "a": "<p>No. The desktop app is opt-in per call. You start the session manually, and the candidate or client is informed in line with your workspace's policy.</p>" },
+      { "q": "Can I use my existing ATS with RecruiterOS?", "a": "<p>Yes. From Studio up, RecruiterOS syncs with Greenhouse, Lever, and Ashby. RecruiterOS is positioned as the structured search layer above your ATS, not a replacement on day one.</p>" },
+      { "q": "What about confidential mandates and data residency?", "a": "<p>Team and Enterprise customers can choose EU or US data residency. On-device transcription is available on Apple Silicon for confidential mandates, and access can be scoped per search and per workspace.</p>" }
+    ],
+    "cta": {
+      "title": "Run your next mandate on RecruiterOS.",
+      "body": "Start free today, install the desktop app on Studio, and see the difference on your next intake call — a structured, defensible record by the time you hang up.",
+      "primary": "Start for free →",
+      "small": "No credit card · Cancel anytime"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+---
+layout: layout.njk
+pageKey: hiw
+permalink: /how-it-works.html
+---
+
+{% set h = site.hiw %}
+<section class="page-hero">
+  <div class="container container-wide">
+    <span class="eyebrow">{{ h.hero.eyebrow }}</span>
+    <h1>{{ h.hero.titleHtml | safe }}</h1>
+    <p>{{ h.hero.body }}</p>
+    <div class="ctas">
+      <a href="/pricing.html#cta" class="btn btn-primary btn-lg">{{ h.hero.ctaPrimary }}</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.pipelineHead.eyebrow }}</span>
+        <h2>{{ h.pipelineHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.pipelineHead.lead }}</p></div>
+    </div>
+    <div class="flow reveal">
+      <div class="flow-steps">
+        {% for s in h.pipeline %}
+          <div class="flow-step">
+            <div class="flow-step-num">{{ s.num }}</div>
+            <h3>{{ s.title }}</h3>
+            <p>{{ s.body | safe }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.rolesHead.eyebrow }}</span>
+        <h2>{{ h.rolesHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.rolesHead.lead }}</p></div>
+    </div>
+    <div class="arch-pillars">
+      <div class="arch-card reveal">
+        <div class="role">{{ h.rolesCan.role }}</div>
+        <h3>{{ h.rolesCan.title }}</h3>
+        <p style="margin-top:8px;">{{ h.rolesCan.body }}</p>
+        <ul class="tight-list" style="margin-top:14px;">
+          {% for b in h.rolesCan.bullets %}<li>{{ b }}</li>{% endfor %}
+        </ul>
+      </div>
+      <div class="arch-card inverse reveal">
+        <div class="role">{{ h.rolesCannot.role }}</div>
+        <h3>{{ h.rolesCannot.title }}</h3>
+        <p style="margin-top:8px;">{{ h.rolesCannot.body }}</p>
+        <ul class="tight-list" style="margin-top:14px;">
+          {% for b in h.rolesCannot.bullets %}<li>{{ b }}</li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.gatesHead.eyebrow }}</span>
+        <h2>{{ h.gatesHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.gatesHead.lead }}</p></div>
+    </div>
+    <div class="evidence-list">
+      {% for g in h.gates %}
+        <div class="evidence-item reveal">
+          <div class="check">{{ g.num }}</div>
+          <div>
+            <h4>{{ g.title }}</h4>
+            <p>{{ g.body | safe }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+    <div style="margin-top:32px;" class="note-rows">
+      <div class="note-row reveal">
+        <div class="ico">!</div>
+        <p>{{ h.gatesNote | safe }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="container container-wide">
+    <div class="section-head center">
+      <div>
+        <span class="eyebrow">{{ h.lifecycleHead.eyebrow }}</span>
+        <h2>{{ h.lifecycleHead.title }}</h2>
+        <p style="margin-top:14px;">{{ h.lifecycleHead.lead }}</p>
+      </div>
+    </div>
+    <div class="pillars">
+      {% for p in h.lifecycle %}
+        <div class="pillar reveal">
+          <div class="pillar-icon">{{ p.icon }}</div>
+          <h3>{{ p.title }}</h3>
+          <p>{{ p.body }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="container container-wide">
+    <div class="cta-banner reveal">
+      <div>
+        <h2>{{ h.cta.title }}</h2>
+        <p>{{ h.cta.body }}</p>
+      </div>
+      <div class="cta-actions">
+        <a href="/pricing.html#cta" class="btn btn-primary btn-lg">{{ h.cta.primary }}</a>
+        <small>{{ h.cta.small }}</small>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+/* =====================================================================
+   RecruiterOS — Modern SaaS design system
+   Inter typography, indigo/violet primary, soft gradients, rounded cards.
+   ===================================================================== */
+
+@import "./_css/tokens.css";
+@import "./_css/reset.css";
+@import "./_css/typography.css";
+@import "./_css/layout.css";
+@import "./_css/components/buttons.css";
+@import "./_css/components/navigation.css";
+@import "./_css/components/hero.css";
+@import "./_css/components/sections.css";
+@import "./_css/components/footer.css";

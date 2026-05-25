@@ -1,0 +1,283 @@
+---
+layout: layout.njk
+pageKey: home
+permalink: /index.html
+---
+
+{% set h = site.home %}
+<!-- ── Hero ── -->
+<section class="hero">
+  <div class="container container-wide">
+    <div class="hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">{{ h.hero.eyebrow }}</span>
+        <h1>{{ h.hero.titleHtml | safe }}</h1>
+        <p class="hero-sub">{{ h.hero.subHtml | safe }}</p>
+        <div class="hero-ctas">
+          <a href="/pricing.html#cta" class="btn btn-primary btn-lg">{{ h.hero.ctaPrimary }}</a>
+          <a href="/how-it-works.html" class="btn btn-ghost btn-lg">{{ h.hero.ctaSecondary }}</a>
+        </div>
+        <div class="hero-meta">
+          {% for item in h.hero.meta %}
+            <span class="hero-meta-item">{{ item }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="reveal" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-card-head">
+            <div>
+              <div class="hero-card-title">{{ h.evidence.title }}</div>
+              <div class="hero-card-sub">{{ h.evidence.context }}</div>
+            </div>
+            <span class="hero-card-tag">{{ h.evidence.tag }}</span>
+          </div>
+          <div class="hero-card-bars">
+            {% for bar in h.evidence.bars %}
+              <div class="bar-line">
+                <span class="bar-label">{{ bar.label }}</span>
+                <div class="bar-track"><div class="bar-fill" style="--w:{{ bar.w }}%"></div></div>
+                <span class="bar-val">{{ bar.val }}</span>
+              </div>
+            {% endfor %}
+          </div>
+          <div class="hero-card-rows">
+            {% for row in h.evidence.rows %}
+              <div class="hero-card-row">
+                <span class="label">{{ row.label }}</span>
+                <span class="baseline">{{ row.baseline }}</span>
+                <span class="skill">{{ row.skill }}</span>
+              </div>
+            {% endfor %}
+          </div>
+          <div class="hero-card-foot">
+            <span class="ok">{{ h.evidence.foot }}</span>
+            <span class="mono">{{ h.evidence.hash }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Logo strip ── -->
+<div class="logo-strip">
+  <div class="container container-wide logo-strip-inner">
+    <span class="logo-strip-label">{{ h.logoStrip.label }}</span>
+    <div class="logo-marks">
+      {% for mark in h.logoStrip.marks %}
+        <span class="logo-mark">
+          <span class="logo-mark-badge" aria-hidden="true">{{ mark.logo }}</span>
+          <span>{{ mark.label }}</span>
+        </span>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- ── Stats ── -->
+<section class="tight">
+  <div class="container container-wide">
+    <div class="stats-grid">
+      {% for stat in h.stats %}
+        <div class="stat reveal">
+          <div class="stat-num">
+            <span>{{ stat.num }}</span>
+            <span class="unit">{{ stat.unit }}</span>
+          </div>
+          <div class="stat-label">{{ stat.label }}</div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ── Pillars ── -->
+<section id="platform">
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.pillarsHead.eyebrow }}</span>
+        <h2>{{ h.pillarsHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.pillarsHead.lead }}</p></div>
+    </div>
+    <div class="pillars">
+      {% for p in h.pillars %}
+        <div class="pillar reveal">
+          <div class="pillar-icon">{{ p.icon }}</div>
+          <h3>{{ p.title }}</h3>
+          <p>{{ p.body | safe }}</p>
+          <ul class="pillar-list">
+            {% for b in p.bullets %}<li>{{ b }}</li>{% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ── Desktop split ── -->
+<section class="bg-grad">
+  <div class="container container-wide">
+    <div class="split">
+      <div class="split-text reveal">
+        <span class="eyebrow">{{ h.skillSection.eyebrow }}</span>
+        <h2 style="margin-top:18px;">{{ h.skillSection.titleHtml | safe }}</h2>
+        <p style="margin-top:14px;">{{ h.skillSection.body1 }}</p>
+        <p>{{ h.skillSection.body2 }}</p>
+        <ul class="tight-list" style="margin-top:18px;">
+          {% for b in h.skillSection.bullets %}<li>{{ b | safe }}</li>{% endfor %}
+        </ul>
+        <div style="margin-top:24px;">
+          <a href="/desktop-app.html" class="btn btn-primary">Explore the desktop app →</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="record-card">
+          <div class="record-card-head">
+            <div class="record-card-name">{{ h.skillCard.name }}</div>
+            <span class="record-version">{{ h.skillCard.version }}</span>
+          </div>
+          <div class="record-rows">
+            {% for r in h.skillCard.rows %}
+              <div class="record-row">
+                <div class="key">{{ r.key }}</div>
+                <div class="val">{{ r.valHtml | safe }}</div>
+              </div>
+            {% endfor %}
+          </div>
+          <div class="record-card-foot">
+            <span class="ok">{{ h.skillCard.footStatus }}</span>
+            <span class="mono">{{ h.skillCard.footMeta }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Flow ── -->
+<section>
+  <div class="container container-wide">
+    <div class="flow reveal">
+      <div class="flow-head">
+        <span class="eyebrow on-dark">{{ h.flow.eyebrow }}</span>
+        <h2>{{ h.flow.title }}</h2>
+        <p>{{ h.flow.lead }}</p>
+      </div>
+      <div class="flow-steps">
+        {% for s in h.flow.steps %}
+          <div class="flow-step">
+            <div class="flow-step-num">{{ s.num }}</div>
+            <h3>{{ s.title }}</h3>
+            <p>{{ s.body | safe }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Industries ── -->
+<section id="industries" class="bg-soft">
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.industriesHead.eyebrow }}</span>
+        <h2>{{ h.industriesHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.industriesHead.lead }}</p></div>
+    </div>
+    <div class="industries">
+      {% for ind in h.industries %}
+        <div class="industry-card reveal">
+          <div class="tagline">{{ ind.tag }}</div>
+          <h4>{{ ind.title }}</h4>
+          <p>{{ ind.body }}</p>
+          <ul class="examples">
+            {% for ex in ind.examples %}<li>{{ ex }}</li>{% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ── Question grid ── -->
+<section>
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.cfoHead.eyebrow }}</span>
+        <h2>{{ h.cfoHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.cfoHead.lead }}</p></div>
+    </div>
+    <div class="qgrid">
+      {% for q in h.cfoQs %}
+        <div class="qcard reveal">
+          <div class="num">{{ q.num }}</div>
+          <h4>{{ q.title }}</h4>
+          <p>{{ q.body }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ── Quote ── -->
+<section class="bg-soft">
+  <div class="container container-wide">
+    <div class="quote reveal">
+      <blockquote>{{ h.quote.text }}</blockquote>
+      <div class="quote-cite">
+        <strong>{{ h.quote.name }}</strong>
+        <span>{{ h.quote.context }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Resources ── -->
+<section>
+  <div class="container container-wide">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">{{ h.resourcesHead.eyebrow }}</span>
+        <h2>{{ h.resourcesHead.title }}</h2>
+      </div>
+      <div class="lead"><p>{{ h.resourcesHead.lead }}</p></div>
+    </div>
+    <div class="resources">
+      {% for r in h.resources %}
+        <a class="res-card reveal" href="#">
+          <div class="res-thumb">{{ r.thumb }}</div>
+          <div class="res-body">
+            <span class="res-tag">{{ r.tag }}</span>
+            <h4>{{ r.title }}</h4>
+            <p>{{ r.body }}</p>
+            <span class="btn-link">{{ r.cta }}</span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section id="cta">
+  <div class="container container-wide">
+    <div class="cta-banner reveal">
+      <div>
+        <h2>{{ h.cta.title }}</h2>
+        <p>{{ h.cta.body }}</p>
+      </div>
+      <div class="cta-actions">
+        <a href="/pricing.html#cta" class="btn btn-primary btn-lg">{{ h.cta.primary }}</a>
+        <a href="#" class="btn btn-ghost-light">{{ h.cta.secondary }}</a>
+        <small>{{ h.cta.small }}</small>
+      </div>
+    </div>
+  </div>
+</section>
